@@ -6745,7 +6745,8 @@
 			)
 			(stroke
 				(width 0)
-				(type dash)
+				(type solid)
+				(color 45 57 255 1)
 			)
 			(fill
 				(type none)
@@ -6760,7 +6761,8 @@
 			)
 			(stroke
 				(width 0)
-				(type dash)
+				(type solid)
+				(color 45 57 255 1)
 			)
 			(fill
 				(type none)
@@ -6771,11 +6773,12 @@
 	(rule_area
 		(polyline
 			(pts
-				(xy 129.54 52.07) (xy 196.215 52.07) (xy 196.85 13.335) (xy 129.54 13.335)
+				(xy 129.54 52.07) (xy 195.2624 52.3874) (xy 195.8974 13.6524) (xy 129.54 13.335)
 			)
 			(stroke
 				(width 0)
-				(type dash)
+				(type solid)
+				(color 45 57 255 1)
 			)
 			(fill
 				(type none)
@@ -6790,7 +6793,8 @@
 			)
 			(stroke
 				(width 0)
-				(type dash)
+				(type solid)
+				(color 45 57 255 1)
 			)
 			(fill
 				(type none)
@@ -6805,7 +6809,8 @@
 			)
 			(stroke
 				(width 0)
-				(type dash)
+				(type solid)
+				(color 45 57 255 1)
 			)
 			(fill
 				(type none)
