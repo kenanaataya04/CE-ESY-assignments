@@ -3810,9 +3810,9 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "RESET"
+	(text "Rest"
 		(exclude_from_sim no)
-		(at 16.256 50.546 0)
+		(at 16.002 52.324 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3822,7 +3822,7 @@
 	)
 	(text "BOOTx"
 		(exclude_from_sim no)
-		(at 65.786 53.086 0)
+		(at 63.246 51.308 0)
 		(effects
 			(font
 				(size 1.27 1.27)
